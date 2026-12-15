@@ -1,0 +1,180 @@
+
+:root {
+  --bg: #07060a;
+  --card: #120d16;
+  --red: #e11d2e;
+  --purple: #7c3aed;
+  --text: #f3eef7;
+  --muted: #9a90a8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      800px 400px at 80% -10%,
+      rgba(124,58,237,.25),
+      transparent
+    ),
+    var(--bg);
+  color: var(--text);
+  font-family: system-ui, Segoe UI, Roboto, sans-serif;
+}
+
+.wrap {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px 16px 48px;
+}
+
+.brand {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: .2em;
+  color: var(--red);
+  text-shadow: 0 0 24px rgba(124,58,237,.6);
+}
+
+.brand p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  letter-spacing: .3em;
+  font-size: .8rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(124,58,237,.35);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 0 30px rgba(124,58,237,.12);
+  margin-bottom: 14px;
+}
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0 12px;
+  background: #0b0810;
+  border: 1px solid #2a2033;
+  border-radius: 10px;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--purple);
+}
+
+label {
+  display: block;
+  color: var(--muted);
+  font-size: .85rem;
+  margin-top: 14px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-weight: 700;
+  font-size: .95rem;
+  cursor: pointer;
+  color: #fff;
+  width: 100%;
+}
+
+.btn.red {
+  background: var(--red);
+}
+
+.btn.dark {
+  background: #241a2c;
+  border: 1px solid #3a2c47;
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 1px solid #3a2c47;
+  width: auto;
+  padding: 6px 12px;
+}
+
+.btn:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.between {
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 12px;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #221a2a;
+  font-size: .92rem;
+}
+
+.stat span {
+  color: var(--muted);
+}
+
+.pill {
+  padding: 2px 10px;
+  border-radius: 99px;
+  background: #241a2c;
+}
+
+.pill.on {
+  background: rgba(34,197,94,.2);
+  color: #4ade80;
+}
+
+.pill.off {
+  background: rgba(225,29,46,.2);
+  color: #f87171;
+}
+
+.msg {
+  min-height: 1.4em;
+  text-align: center;
+  font-size: .9rem;
+}
+
+.msg.ok {
+  color: #4ade80;
+}
+
+.msg.err {
+  color: #f87171;
+}

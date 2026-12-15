@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07060a">
+  <title>PK JAAT | DEX CONTROL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="wrap">
+
+  <header class="brand">
+    <h1>PK JAAT</h1>
+    <p>PK JAAT CONTROL</p>
+  </header>
+
+  <section id="loginCard" class="card">
+    <h2>Admin Login</h2>
+
+    <input id="email" type="email"
+      placeholder="Admin email" autocomplete="username">
+
+    <input id="password" type="password"
+      placeholder="Password" autocomplete="current-password">
+
+    <button id="loginBtn" class="btn red">LOGIN</button>
+  </section>
+
+  <section id="dashboard" class="card hidden">
+
+    <div class="row between">
+      <h2>Redirect Control</h2>
+      <button id="logoutBtn" class="btn ghost">Logout</button>
+    </div>
+
+    <div class="stat">
+      <span>Redirect Status</span>
+      <b id="status" class="pill">—</b>
+    </div>
+
+    <div class="stat">
+      <span>Firebase</span>
+      <b id="conn" class="pill">—</b>
+    </div>
+
+    <div class="stat">
+      <span>Last updated</span>
+      <b id="updated">—</b>
+    </div>
+
+    <div class="row">
+      <button id="onBtn" class="btn red">ON</button>
+      <button id="offBtn" class="btn dark">OFF</button>
+    </div>
+
+    <label for="url">Redirect URL (HTTPS only)</label>
+
+    <input id="url" type="url"
+      placeholder="https://example.com">
+
+    <button id="saveBtn" class="btn red">SAVE URL</button>
+
+  </section>
+
+  <div id="msg" class="msg" role="status"></div>
+
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
